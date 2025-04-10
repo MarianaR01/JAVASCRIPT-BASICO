@@ -24,7 +24,8 @@ switch (weekDay) {
         console.log("Hoy es viernes");
     break;
 
-    case "sabado" || "domingo":
+    case "sabado":
+        case"domingo":
         console.log("Hoy es fin de semana");
     break;
 
