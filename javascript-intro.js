@@ -107,7 +107,7 @@ const persona = {
     nombre: "Angelica",
     primerApellido: "Giraldo",
     segundoApellido: "Bonilla",
-    nombreCompleto: function() {
+    nombreCompleto() {
         // this es una palabra reservada que hace referencia al objeto mismo
         return this.nombre + " " + this.primerApellido + " " + this.segundoApellido;
     }
